@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products Page</title>
+  <!-- google fonts  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+  href="https://fonts.googleapis.com/css2?family=Inter&family=Roboto:wght@300&display=swap"
+  rel="stylesheet"
+  />
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- title favicon icon  -->
+    <link rel="icon" href="../assets/favicon_ug.png" id="favicon" />
+    <link rel="stylesheet" href="../theme_fonts/fonts.css" />
+    <link rel="stylesheet" href="../navBar/navbar.css">
+    <link rel="stylesheet" href="../Sidebar_cart/sidebar.css">
+    <link rel="stylesheet" href="../UserProfile/commonmyprofile.css" />
+    <link rel="stylesheet" href="../popUp/popup.css"> 
+    <!-- Css of this page -->
+    <link rel="stylesheet" href="Bathproducts.css" />
+    <!-- Css of this page -->
+    <link rel="stylesheet" href="../footer/footer.css">
+    <script
+      src="https://kit.fontawesome.com/b78a585d56.js"
+      crossorigin="anonymous"
+    ></script>
+
+  </head>
+  <body >
+    <header class="nav-header">
+      <div id="white-sides"></div>
+      <div id="nav1">
+        <ul class="fullNav">
+          <li class="big-home1">
+            <a href="../index.html"><img src="../assets/logoPNG.png" alt="Urban Glam"></a>
+          </li>
+          <li class="font-nav1-items"><a href="BathProducts.html">Categories</a></li>  
+          <li class="font-nav1-items"><a href="BathProducts.html">Brands</a></li>
+          <li class="font-nav1-items"><a href="BathProducts.html">New Arrivals</a></li>
+          <li class="font-nav1-items"><a href="BathProducts.html">Offers</a></li>
+        </ul>
+        <ul class="iconNav">
+          <li class="small-home1">
+            <a href="../index.html"><img src="../assets/logoPNG.png" alt="Urban Glam" /></a>
+          </li>
+          <li class="mobile-nav-right" style="display: flex; align-items: center; gap: 18px; margin-left: auto;">
+            <button class="toggle-dark" onclick="toggleDarkMode()" style="background: none; border: none; cursor: pointer;">
+              <i class="fa-solid fa-moon" style="font-size: 20px; color: var(--primary-text-black);"></i>
+            </button>
+            <a href="../UserProfile/myprofile/MyProfile.html">
+              <i class="fa-regular fa-user" style="font-size: 20px; color: var(--primary-text-black);"></i>
+            </a>
+            <div class="cartIcon-click" style="cursor: pointer;">
+              <i class="fa-solid fa-bag-shopping" style="font-size: 20px; color: var(--primary-text-black);"></i>
+            </div>
+          </li>
+        </ul>
+        
+        <div class="search right">
+          <button class="serach-icon"><i class="fa fa-magnifying-glass"></i></button>
+          <input type="text" placeholder="Search on Urban Glam" />
+          <button class="sign">Sign in</button>
+
+          <div class="dropdown">
+            <div class="dropbtn">
+              <img src="../assets/nav-user-icon.svg"  alt="usericon">
+             <span>  User</span>
+            </div>
+            <div class="dropdown-content">
+              <a href="../UserProfile/myprofile/MyProfile.html"><i class="fa-regular fa-user"></i> Profile</a>
+              <a href="../UserProfile/myorder/myorder.html"> <i class="fa-solid fa-basket-shopping"></i> Orders</a>
+              <a href="../UserProfile/mywhishlist/mywishllist.html"><i class="fa-regular fa-heart"></i> Wishlist</a>
+              <a href="../UserProfile/mywallet/Mywallet.html"><i class="fa-solid fa-wallet"></i> Wallet</a>
+              <a href="#" id="forPopup"><i class="fa-solid fa-power-off"></i> Log out</a>
+            </div>
+          </div>
+          <button class="nav-bar-signupbtn"><span>Sign in</span></button>
+          
+          <img class="cartIcon-click" src="../assets/cart-icon.svg" alt="" />
+        
+          
+        </div>
+        
+
+      </div>
+      <div id="nav2">
+        <ul>
+          <li class="font-nav2-items"><a href="BathProducts.html">Makeup</a></li>
+          <li class="font-nav2-items"><a href="BathProducts.html">Skin</a></li>
+          <li class="font-nav2-items"><a href="BathProducts.html">Hair</a></li>
+          <li class="font-nav2-items"><a href="BathProducts.html">Bath & Body</a></li>
+          <li class="font-nav2-items"><a href="BathProducts.html">Fragrance</a></li>
+          <li class="font-nav2-items"><a href="BathProducts.html">Wellness</a></li>
+        </ul>
+      </div>
+    </header>
+    <div class="logoutPopup">
+      <h3>Are you sure you want to logout?</h3>
+      <ul>
+        <li id="logout1">Logout</li>
+        <li id="logout2">Logout from all devices</li>
+        <li class="cancleLogout" id="logoutPopback">Cancel</li>
+      </ul>
+    </div>
+    <div class="cart-sidebar-view">
+      <div class="sidebar-dim-overlay"></div>
+      <div class="coupon-sidebar"></div>
+      <div class="cart-sidebar">
+        <div class="cart-sidebar__header">
+          <div>
+            <div class="cart-sidebar-back-arrow">
+              <img src="../assets/sidebar-back-arrow.svg" alt="" />
+            </div>
+            <p class="font-cart-sidebar-heading">Bag</p>
+            <p class="font-cart-sidebar-subheading">15 items</p>
+          </div>
+          <a href="../UserProfile/mywhishlist/mywishllist.html" class="font-sidebar-item-small_pinkBold" style="text-decoration: none; cursor: pointer;">View Wishlist</a>
+        </div>
+        <div class="cart-sidebar-all-items"></div>
+        <div class="cart-sidebar__footer">
+          <div class="cart-sidebar__grand-total__div">
+            <p class="font-cart-sidebar-heading cart-sidebar__grand-total">
+              ₹4832
+            </p>
+            <p class="font-sidebar-item-small cart-sidebar__grand-total_disp">
+              Grand Total
+              <img src="../assets/small-warn.svg" alt="" />
+            </p>
+          </div>
+          <button class="font-cart-sidebar-headingWhite cart-proceed-btn">
+            <p>Proceed</p>
+            <img src="../assets/sidebar-proceed-arrow.svg" alt="" />
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="Bath-Pro">
+
+
+    <div class="BathMaindiv">
+      <h3 class="BathMainhead font-product-page-title">Bath & Body</h3>
+      <div class="BathMainImg">
+        <img
+          src="https://images-static.nykaa.com/uploads/a0617c8d-9a93-4da0-ab70-b10d41f91e2e.jpg?tr=w-1200,cm-pad_resize"
+          alt="Bath & Body Main image"
+        />
+      </div>
+    </div>
+
+
+
+
+    <h3 class="BathMainhead font-product-page-title" >All Products</h3>
+    <div class="Bathchild">
+      <div class="Bathmenu">
+        <div class="Bathchild1">
+          <div class="mobile-drawer-header">
+            <span class="mobile-drawer-title" id="mobileDrawerTitle">Filter</span>
+            <button type="button" class="mobile-drawer-close" id="mobileDrawerClose">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+          <div class="Bc1-select-btn">
+            <span class="Bc1-btn-text"
+              >Sort By: <span class="Bc1-brn-text2">Items</span></span
+            >
+            <span class="Bc1-arrow-dwn">
+              <!-- <i class="fa-chevron-down"></i> -->
+              <i class="fa-solid fa-bars"></i>
+              <!-- <p> ></p> -->
+            </span>
+          </div>
+          <ul class="Bc1-list-items">
+            <li class="Bc1-list-items1">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Popularity</span>
+            </li>
+            <li class="Bc1-list-items1">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Discount</span>
+            </li>
+            <li class="Bc1-list-items1">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Name</span>
+            </li>
+            <li class="Bc1-list-items1">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Customer Top Rated</span>
+            </li>
+            <li class="Bc1-list-items1">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> New Arrival</span>
+            </li>
+          </ul>
+          <div class="Bc1-select-btn2">
+            <span class="Bc1-btn-text"
+              >Category <span class="Bc1-brn-text2"></span
+            ></span>
+            <span class="Bc1-arrow-dwn">
+              <!-- <i class="fa-chevron-down"></i> -->
+              <i class="fa-solid fa-bars"></i>
+              <!-- <p> ></p> -->
+            </span>
+          </div>
+          <ul class="Bc1-list-items-ul2">
+            <li class="Bc1-list-items2">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Moisturiser</span>
+            </li>
+            <li class="Bc1-list-items2">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Soap</span>
+            </li>
+            <li class="Bc1-list-items2">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Shower gel</span>
+            </li>
+            <li class="Bc1-list-items2">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Sun Protection</span>
+            </li>
+            <li class="Bc1-list-items2">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Scrub & Exfoliators</span>
+            </li>
+          </ul>
+          <div class="Bc1-select-btn3">
+            <span class="Bc1-btn-text"
+              >Brands <span class="Bc1-brn-text2"></span
+            ></span>
+            <span class="Bc1-arrow-dwn">
+              <!-- <i class="fa-chevron-down"></i> -->
+              <i class="fa-solid fa-bars"></i>
+              <!-- <p> ></p> -->
+            </span>
+          </div>
+          <ul class="Bc1-list-items-ul3">
+            <input
+              type="text"
+              placeholder="  Search"
+              class="Bath-Barnd-Search"
+              style="
+                height: 26px;
+                border: 0.5em;
+                border-radius: 0.5px;
+                width: 100%;
+                align-items: center;
+                background-color: #ebebeb;
+              "
+            />
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> L'Occitane</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Forest Essentials</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Kama Ayurveda</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Moroccanoil</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Jo Malone London</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Sol De Janeiro</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> SADHEV</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> HERMES</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> RAS Luxury Oils</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">NUXE</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Maate</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Truefitt & Hill</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Caudalie</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Aminu</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Kiehl's</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text"> Shankara</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Diego Dalla Palma Milano</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Aveda</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Mario Badescu</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Aveda Pro</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Kayali</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">DIOR</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Carolina Herrera</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Guerlain</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Wishful</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Pollution Free By Guudcure</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">WeDo Professional</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Elizabeth Arden</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Anastasia Beverly Hills</span>
+            </li>
+            <li class="Bc1-list-items3">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Nudestixs</span>
+            </li>
+          </ul>
+          <div class="Bc1-select-btn4">
+            <span class="Bc1-btn-text"
+              >Price <span class="Bc1-brn-text2"></span
+            ></span>
+            <span class="Bc1-arrow-dwn">
+              <!-- <i class="fa-chevron-down"></i> -->
+              <i class="fa-solid fa-bars"></i>
+              <!-- <p> ></p> -->
+            </span>
+          </div>
+          <ul class="Bc1-list-items-ul4">
+            <li class="Bc1-list-items4">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Rs. 0 - Rs. 499</span>
+            </li>
+            <li class="Bc1-list-items4">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Rs. 500 - Rs. 999</span>
+            </li>
+            <li class="Bc1-list-items4">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Rs. 1000 - Rs. 1999</span>
+            </li>
+            <li class="Bc1-list-items4">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Rs. 2000 - Rs. 3999</span>
+            </li>
+            <li class="Bc1-list-items4">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Rs. 4000 & Above</span>
+            </li>
+          </ul>
+          <div class="Bc1-select-btn5">
+            <span class="Bc1-btn-text"
+              >Discount <span class="Bc1-brn-text2"></span
+            ></span>
+            <span class="Bc1-arrow-dwn">
+              <!-- <i class="fa-chevron-down"></i> -->
+              <i class="fa-solid fa-bars"></i>
+              <!-- <p> ></p> -->
+            </span>
+          </div>
+          <ul class="Bc1-list-items-ul5">
+            <li class="Bc1-list-items5">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">30% And Above</span>
+            </li>
+            <li class="Bc1-list-items5">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">20% And Above</span>
+            </li>
+            <li class="Bc1-list-items5">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">10% And Above</span>
+            </li>
+            <li class="Bc1-list-items5">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">All Discounted Products</span>
+            </li>
+          </ul>
+          <div class="Bc1-select-btn6">
+            <span class="Bc1-btn-text"
+              >Avg Rating<span class="Bc1-brn-text2"></span
+            ></span>
+            <span class="Bc1-arrow-dwn">
+              <!-- <i class="fa-chevron-down"></i> -->
+              <i class="fa-solid fa-bars"></i>
+              <!-- <p> ></p> -->
+            </span>
+          </div>
+          <ul class="Bc1-list-items-ul6">
+            <li class="Bc1-list-items6">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">4 Stars & Above</span>
+            </li>
+            <li class="Bc1-list-items6">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">3 Stars & Above</span>
+            </li>
+            <li class="Bc1-list-items6">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">2 Stars & Above</span>
+            </li>
+            <li class="Bc1-list-items6">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">1 Star & Above</span>
+            </li>
+          </ul>
+          <div class="Bc1-select-btn7">
+            <span class="Bc1-btn-text"
+              >Preference<span class="Bc1-brn-text2"></span
+            ></span>
+            <span class="Bc1-arrow-dwn">
+              <!-- <i class="fa-chevron-down"></i> -->
+              <i class="fa-solid fa-bars"></i>
+              <!-- <p> ></p> -->
+            </span>
+          </div>
+          <ul class="Bc1-list-items-ul7">
+            <input
+              type="text"
+              placeholder="  Search"
+              class="Bath-Preference-Search"
+              style="
+                height: 26px;
+                border: 0.5em;
+                border-radius: 0.5px;
+                width: 100%;
+                align-items: center;
+                background-color: #ebebeb;
+              "
+            />
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Cruelty-Free</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Natural</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Vegan</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Paraben Free</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Herbal</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Organic</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Sulphate Free</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Petrochemical-Free</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Paraben-Free</span>
+            </li>
+            <li class="Bc1-list-items1">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Sulfate-Free</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Synthetic Color-Free</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Petrochemical-Free</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Paraben-Free</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Sulfate-Free</span>
+            </li>
+            <li class="Bc1-list-items7">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Synthetic Color-Free</span>
+            </li>
+          </ul>
+          <div class="Bc1-select-btn8">
+            <span class="Bc1-btn-text"
+              >Formulation<span class="Bc1-brn-text2"></span
+            ></span>
+            <span class="Bc1-arrow-dwn">
+              <!-- <i class="fa-chevron-down"></i> -->
+              <i class="fa-solid fa-bars"></i>
+              <!-- <p> ></p> -->
+            </span>
+          </div>
+          <ul class="Bc1-list-items-ul8">
+            <li class="Bc1-list-items8">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Cream</span>
+            </li>
+            <li class="Bc1-list-items8">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Liquid</span>
+            </li>
+            <li class="Bc1-list-items8">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Oil</span>
+            </li>
+            <li class="Bc1-list-items8">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Lotion/Body Butter</span>
+            </li>
+            <li class="Bc1-list-items8">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Balm</span>
+            </li>
+            <li class="Bc1-list-items8">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Gel</span>
+            </li>
+            <li class="Bc1-list-items8">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Scrub</span>
+            </li>
+            <li class="Bc1-list-items8">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Foam</span>
+            </li>
+            <li class="Bc1-list-items8">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Spray</span>
+            </li>
+            <li class="Bc1-list-items8">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Powder</span>
+            </li>
+            <li class="Bc1-list-items8">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Bar</span>
+            </li>
+          </ul>
+          <div class="Bc1-select-btn9">
+            <span class="Bc1-btn-text"
+              >Gender<span class="Bc1-brn-text2"></span
+            ></span>
+            <span class="Bc1-arrow-dwn">
+              <!-- <i class="fa-chevron-down"></i> -->
+              <i class="fa-solid fa-bars"></i>
+              <!-- <p> ></p> -->
+            </span>
+          </div>
+          <ul class="Bc1-list-items-ul9">
+            <li class="Bc1-list-items9">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Female</span>
+            </li>
+            <li class="Bc1-list-items9">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Unisex</span>
+            </li>
+            <li class="Bc1-list-items9">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Male</span>
+            </li>
+            <li class="Bc1-list-items9">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Boy</span>
+            </li>
+            <li class="Bc1-list-items9">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Girl</span>
+            </li>
+          </ul>
+          <div class="Bc1-select-btn10">
+            <span class="Bc1-btn-text"
+              >Skin Type<span class="Bc1-brn-text2"></span
+            ></span>
+            <span class="Bc1-arrow-dwn">
+              <!-- <i class="fa-chevron-down"></i> -->
+              <i class="fa-solid fa-bars"></i>
+              <!-- <p> ></p> -->
+            </span>
+          </div>
+          <ul class="Bc1-list-items-ul10">
+            <li class="Bc1-list-items10">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Normal</span>
+            </li>
+            <li class="Bc1-list-items10">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Dry</span>
+            </li>
+            <li class="Bc1-list-items10">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Sensitive</span>
+            </li>
+            <li class="Bc1-list-items10">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Combination</span>
+            </li>
+            <li class="Bc1-list-items10">
+              <span class="Bc1-checkbox">
+                <!-- <i class="fa-regular fa-square-check check-icon"></i> -->
+                <i class="fa-solid fa-check check-icon"></i>
+              </span>
+              <span class="Bc1-item-text">Oily</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="Bathchild2">
+        <!-- --append--  -->
+      </div>
+    </div>
+    <div class="pagination">
+      <div>
+        <p>
+          Page <span class="pagechangetext">1</span> of
+          <span class="pagechangetext2"> 6</span>
+        </p>
+      </div>
+      <div>
+        <a class="" onclick="changeprev(1); return false" href="#">&laquo;</a>
+        <a class="active" onclick="changeclass(); return false" href="#">1</a>
+        <a class="" href="#" onclick="changeclass(); return false">2</a>
+        <a class="" href="#" onclick="changeclass(); return false">3</a>
+        <a class="" href="#" onclick="changeclass(); return false">4</a>
+        <a class="" href="#" onclick="changeclass(); return false">5</a>
+        <a class="" href="#" onclick="changeprev(2); return false">&raquo;</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="mobile-sheet-overlay" id="mobileSheetOverlay"></div>
+  <div class="mobile-sort-filter-bar">
+    <button type="button" class="msfb-btn" id="mobileSortBtn">
+      <i class="fa-solid fa-sort"></i>
+      <span>Sort By</span>
+    </button>
+    <div class="msfb-divider"></div>
+    <button type="button" class="msfb-btn" id="mobileFilterBtn">
+      <i class="fa-solid fa-filter"></i>
+      <span>Filter</span>
+    </button>
+  </div>
+
+    <div class="footer-playstore">
+      <div>
+        <i class="fa fa-mobile"></i>
+        EXPERIENCE THE URBAN GLAM MOBILE APP
+      </div>
+
+      <div>
+        <img src="Asset/google-play.svg" alt="google play store" />
+        <img src="Asset/apple.-store.svg" alt="Apple play store" />
+      </div>
+    </div>
+
+        <!-- pop up  -->
+        <div class="pop-up-alert-view">
+          <div class="pop-up-alert">
+            <i class="fa-solid fa-circle-check"></i>
+            <p>Product has been added to Wishlist.</p>
+          </div>
+        </div>
+
+    <footer id="footer">
+      <div class="footer-layer-1">
+        <div class="footer-list-div">
+          <header><img src="../assets/logoPNG.png" alt="Urban Glam" style="height: 40px; width: auto; object-fit: contain; filter: brightness(0) invert(1);"></header>
+          <ul>
+            <li><a href="../pages/contact.html" style="color: inherit; text-decoration: none;">About Us</a></li>
+            <li><a href="../pages/contact.html" style="color: inherit; text-decoration: none;">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-list-div">
+          <header>Help</header>
+          <ul>
+            <li><a href="../pages/contact.html" style="color: inherit; text-decoration: none;">Contact Us</a></li>
+            <li><a href="mailto:support@urbancosmetics.in" style="color: inherit; text-decoration: none;">support@urbancosmetics.in</a></li>
+            <li><a href="mailto:order@urbancosmetics.in" style="color: inherit; text-decoration: none;">order@urbancosmetics.in</a></li>
+            <li><a href="tel:+919152971286" style="color: inherit; text-decoration: none;">+91 9152971286</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-list-div">
+          <header>Legal</header>
+          <ul>
+            <li><a href="../pages/terms.html" style="color: inherit; text-decoration: none;">Terms of Service</a></li>
+            <li><a href="../pages/privacy.html" style="color: inherit; text-decoration: none;">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-list-div">
+          <header>Connect</header>
+          <ul>
+            <li><a href="https://www.instagram.com/urbanglam__cosmetic_store?igsh=bXYyMG16YzEydGli" target="_blank" style="color: inherit; text-decoration: none;"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+            <li><a href="https://wa.me/919152971286" target="_blank" style="color: inherit; text-decoration: none;"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+            <li><a href="mailto:urbanglambeautycosmetics@gmail.com" style="color: inherit; text-decoration: none;"><i class="fa-solid fa-envelope"></i> Email</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-layer-3">
+        <div class="footer-credit" style="text-align: center; padding: 20px 0;">
+          <p style="margin: 0; font-size: 0.85em;">Shop No. 06, Shiv Shakti Bldg., Shanti Vidyanagri, Ghodbunder Road, Mira Road (E), Thane - 401107</p>
+          <p style="margin: 10px 0 0 0;">&copy; 2024 Urban Glam Beauty & Cosmetics. All rights reserved. | <a href="https://urbancosmetics.in" style="color: inherit;">urbancosmetics.in</a></p>
+        </div>
+      </div>
+    </footer>
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="BathProducts.js"></script>
+    <script src="../navBar/navbar.js"></script>
+    <script src="../Sidebar_cart/sidebar.js"></script>
+    <script src="../UserProfile/logoutForIndex.js"></script>
+    <script src="../theme_fonts/theme.js"></script>
+  </body>
+</html>

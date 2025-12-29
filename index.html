@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- font-awesome - social media icons -->
+    <script
+    src="https://kit.fontawesome.com/b78a585d56.js"
+    crossorigin="anonymous"
+  ></script>
+  <!-- google fonts  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+  href="https://fonts.googleapis.com/css2?family=Inter&family=Roboto:wght@300&display=swap"
+  rel="stylesheet"
+  />
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- css -->
+    <link rel="stylesheet" href="theme_fonts/fonts.css" />
+    <link rel="stylesheet" href="home/home.css" />
+    <link rel="stylesheet" href="footer/footer.css">
+    <link rel="stylesheet" href="navBar/navbar.css">
+    <link rel="stylesheet" href="Sidebar_cart/sidebar.css">
+    <link rel="stylesheet" href="UserProfile/commonmyprofile.css" />
+    <link rel="icon" href="assets/favicon_ug.png" id="favicon" />
+    <title>Urban Glam - Premium Cosmetics & Beauty</title>
+  </head>
+  <body>
+    <header class="nav-header">
+      <div id="white-sides"></div>
+      <div id="nav1">
+        <ul class="fullNav">
+          <li class="big-home1">
+            <a href="index.html"><img src="assets/logoPNG.png" alt="Urban Glam" /></a>
+          </li>
+          <li class="font-nav1-items"><a href="ProductPage/BathProducts.html">Categories</a></li>  
+          <li class="font-nav1-items"><a href="ProductPage/BathProducts.html">Brands</a></li>
+          <li class="font-nav1-items"><a href="ProductPage/BathProducts.html">New Arrivals</a></li>
+          <li class="font-nav1-items"><a href="ProductPage/BathProducts.html">Offers</a></li>
+        </ul>
+        <ul class="iconNav">
+          <li class="small-home1">
+            <a href="index.html"><img src="./assets/logoPNG.png" alt="Urban Glam" /></a>
+          </li>
+          <li class="mobile-nav-right" style="display: flex; align-items: center; gap: 15px; margin-left: auto;">
+            <button class="toggle-dark" onclick="toggleDarkMode()" style="background: none; border: none; cursor: pointer;">
+              <i class="fa-solid fa-moon" style="font-size: 18px; color: var(--primary-text-black);"></i>
+            </button>
+            <a href="UserProfile/myprofile/MyProfile.html">
+              <i class="fa-regular fa-user" style="font-size: 18px; color: var(--primary-text-black);"></i>
+            </a>
+            <div class="cartIcon-click" style="cursor: pointer;">
+              <i class="fa-solid fa-bag-shopping" style="font-size: 18px; color: var(--primary-text-black);"></i>
+            </div>
+          </li>
+        </ul>
+        
+        <div class="search right">
+          <button class="serach-icon"><i class="fa fa-magnifying-glass"></i></button>
+          <input type="text" placeholder="Search on Urban Glam" />
+          <button class="sign">Sign in</button>
+
+          <div class="dropdown">
+            <div class="dropbtn">
+              <img src="./assets/nav-user-icon.svg" alt="usericon">
+             <span>User</span>
+            </div>
+            <div class="dropdown-content">
+              <a href="UserProfile/myprofile/MyProfile.html"><i class="fa-regular fa-user"></i> Profile</a>
+              <a href="UserProfile/myorder/myorder.html"><i class="fa-solid fa-basket-shopping"></i> Orders</a>
+              <a href="UserProfile/mywhishlist/mywishllist.html"><i class="fa-regular fa-heart"></i> Wishlist</a>
+              <a href="UserProfile/mywallet/Mywallet.html"><i class="fa-solid fa-wallet"></i> Wallet</a>
+              <a href="#" id="forPopup"><i class="fa-solid fa-power-off"></i> Log out</a>
+            </div>
+          </div>
+          <button class="nav-bar-signupbtn"><span>Sign in</span></button>
+          
+          <img class="cartIcon-click" src="./assets/cart-icon.svg" alt="" />
+        </div>
+
+      </div>
+      <div id="nav2">
+        <ul>
+          <li class="font-nav2-items"><a href="ProductPage/BathProducts.html">Makeup</a></li>
+          <li class="font-nav2-items"><a href="ProductPage/BathProducts.html">Skin</a></li>
+          <li class="font-nav2-items"><a href="ProductPage/BathProducts.html">Hair</a></li>
+          <li class="font-nav2-items"><a href="ProductPage/BathProducts.html">Bath & Body</a></li>
+          <li class="font-nav2-items"><a href="ProductPage/BathProducts.html">Fragrance</a></li>
+          <li class="font-nav2-items"><a href="ProductPage/BathProducts.html">Wellness</a></li>
+        </ul>
+      </div>
+    </header>
+    <div class="logoutPopup">
+      <h3>Are you sure you want to logout?</h3>
+      <ul>
+        <li id="logout1">Logout</li>
+        <li id="logout2">Logout from all devices</li>
+        <li class="cancleLogout" id="logoutPopback">Cancel</li>
+      </ul>
+    </div>
+    <div class="cart-sidebar-view">
+      <div class="sidebar-dim-overlay"></div>
+      <div class="coupon-sidebar"></div>
+      <div class="cart-sidebar">
+        <div class="cart-sidebar__header">
+          <div>
+            <div class="cart-sidebar-back-arrow">
+              <img src="./assets/sidebar-back-arrow.svg" alt="" />
+            </div>
+            <p class="font-cart-sidebar-heading">Bag</p>
+            <p class="font-cart-sidebar-subheading">15 items</p>
+          </div>
+          <a href="UserProfile/mywhishlist/mywishllist.html" class="font-sidebar-item-small_pinkBold" style="text-decoration: none; cursor: pointer;">View Wishlist</a>
+        </div>
+        <div class="cart-sidebar-all-items"></div>
+        <div class="cart-sidebar__footer">
+          <div class="cart-sidebar__grand-total__div">
+            <p class="font-cart-sidebar-heading cart-sidebar__grand-total">
+              ₹4832
+            </p>
+            <p class="font-sidebar-item-small cart-sidebar__grand-total_disp">
+              Grand Total
+              <img src="./assets/small-warn.svg" alt="" />
+            </p>
+          </div>
+          <button class="font-cart-sidebar-headingWhite cart-proceed-btn">
+            <p>Proceed</p>
+            <img src="./assets/sidebar-proceed-arrow.svg" alt="" />
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="home-main-div">
+      <div class="home-section-best-in-beauty">
+        <p class="font-home-section-heading">Best In Beauty</p>
+        <p class="font-home-section-subheading">Today’s Top Offers</p>
+       
+         <div class="home-top-offer-carousel"> 
+
+          <div class="carousel-container"> 
+     
+            <i  id="prevBtn"></i>
+            <i  id="nextBtn"></i>
+            
+            <div class="carousel-slide"> 
+              <img src="https://images-static.nykaa.com/uploads/39b25aa2-a962-4e99-a3cf-f65133e73464.jpg?tr=w-2400,cm-pad_resize" id="lastClone" alt="1"> 
+              <img src="https://images-static.nykaa.com/uploads/5b1a50c9-4892-46b5-ba52-199e41a5acd1.jpg?tr=w-2400,cm-pad_resize" alt=""> 
+              <img src="https://images-static.nykaa.com/uploads/39b25aa2-a962-4e99-a3cf-f65133e73464.jpg?tr=w-2400,cm-pad_resize" alt=""> 
+              <img src="https://images-static.nykaa.com/uploads/c6707bec-86ec-4ad6-b388-75ecdcefa730.jpg?tr=w-2400,cm-pad_resize" alt=""> 
+              <img src="https://images-static.nykaa.com/uploads/91a7243e-2182-4e18-a4da-cae2829ce40e.jpg?tr=w-2400,cm-pad_resize" alt=""> 
+              <img src="https://images-static.nykaa.com/uploads/d3ab843c-238a-409f-86f2-6717ee845c7e.jpg?tr=w-2400,cm-pad_resize" alt=""> 
+              <img src="https://images-static.nykaa.com/uploads/bb70000a-8e8b-4588-bc33-a2c36f27ca9a.jpg?tr=w-2400,cm-pad_resize" alt="">
+              <img src="https://images-static.nykaa.com/uploads/bb70000a-8e8b-4588-bc33-a2c36f27ca9a.jpg?tr=w-2400,cm-pad_resize" id="firstClone" alt=""> 
+            </div> 
+          </div> 
+
+
+
+
+
+
+        </div>
+        <div class="home-payday-image">
+          <img src="./assets/paydayX4.jpg" alt="" />
+        </div>
+        <div class="home-flat-off">
+          <img src="./assets/flatX4.jpg" alt="" />
+        </div>
+      </div>
+      <div class="home-section-top-brands">
+        <p class="font-home-section-heading">Top Brands</p>
+        <p class="font-home-section-subheading">In The Spotlight</p>
+        <div class="home-section-top-brands-items"></div>
+      </div>
+      <div class="home-section-try-buy-carousel"></div>
+      <div class="home-section-only-at-nykaa">
+        <p class="font-home-section-heading">Only At Urban Glam</p>
+        <p class="font-home-section-subheading">
+          Exciting Deals On Exclusive Brands
+        </p>
+        <div class="home-section-only-at-nykaa-items"></div>
+      </div>
+      <div class="home-section-discover-fav">
+        <p class="font-home-section-heading">Discover Our Favourites</p>
+        <p class="font-home-section-subheading">
+          Selection Of Our Finest 10 Products
+        </p>
+        <div class="home-section-discover-fav-trending">
+          <img src="./assets/trending4x.jpg" alt="" />
+        </div>
+        <div class="home-section-discover-fav-carousel"></div>
+      </div>
+      <div class="home-section-featured-brands">
+        <p class="font-home-section-heading">Featured Brands</p>
+        <p class="font-home-section-subheading">Offers You Can’t Miss</p>
+        <div class="home-section-featured-brands-items"></div>
+      </div>
+      <div class="home-section-below-featured-brands">
+        <div class="home-section-below-featured-brands-items"></div>
+      </div>
+      <div class="home-section-everyday-essentials">
+        <p class="font-home-section-heading">Everyday Essentials</p>
+        <p class="font-home-section-subheading">Daily Deals On Beauty Needs</p>
+        <div class="home-section-everyday-essentials-crazy">
+          <img src="./assets/crazy4x.jpg" alt="" />
+        </div>
+        <div class="home-section-everyday-essentials-carousel"></div>
+      </div>
+      <div class="home-section-in-focus">
+        <p class="font-home-section-heading">Categories In Focus</p>
+        <p class="font-home-section-subheading">Shop Our Special Curations</p>
+        <div class="home-section-in-focus-items">
+          <img
+            src="https://images-static.nykaa.com/uploads/442497de-0e94-49f0-a055-296caf4a4506.jpg?tr=w-600,cm-pad_resize"
+            alt=""
+          />
+          <img
+            src="https://images-static.nykaa.com/uploads/278adfbe-b973-4eff-a964-d1e933e8daea.jpg?tr=w-600,cm-pad_resize"
+            alt=""
+          />
+        </div>
+      </div>
+      <div class="home-section-brand-miss">
+        <p class="font-home-section-heading">Brand You Can't Miss</p>
+        <p class="font-home-section-subheading">More Offers On Beauty</p>
+        <div class="home-section-brand-miss-items">
+          <p class="font-home-carousel-title">Luxe</p>
+          <div class="home-section-brand-miss-carousel home-section-luxe-carousel"></div>
+          <p class="font-home-carousel-title">Makeup</p>
+          <div class="home-section-brand-miss-carousel home-section-makeup-carousel"></div>
+          <p class="font-home-carousel-title">Skin</p>
+          <div class="home-section-brand-miss-carousel home-section-skin-carousel"></div>
+          <p class="font-home-carousel-title">More In Beauty</p>
+          <div class="home-section-brand-miss-carousel home-section-MoreInBeauty-carousel"></div>
+          <p class="font-home-carousel-title">Global Faves</p>
+          <div class="home-section-brand-miss-carousel home-section-globalFaves-carousel"></div>
+        </div>
+      </div>
+      <div class="home-section-influencers">
+        <p class="font-home-section-heading">Influencer's Picks</p>
+        <p class="font-home-section-subheading">What Your Favourites Love</p>
+        <div class="home-section-influencers-carousel"></div>
+      </div>
+      <div class="home-section-buying-guides">
+        <p class="font-home-section-heading">Buying Guides</p>
+        <p class="font-home-section-subheading">Beauty How To's And Trends</p>
+        <div class="home-section-buying-guides-carousel"></div>
+        <button class="home-section-buying-btn">
+          <span>Explore All </span>
+          <span>›</span>
+        </button>
+      </div>
+      <div class="home-section-editor-choice">
+        <p class="font-home-section-heading">Editor’s Choice</p>
+        <p class="font-home-section-subheading">Handpicked By Our Experts</p>
+        <div class="home-section-editor-choice-items"></div>
+      </div>
+      <div class="home-section-game-zone">
+        <p class="font-home-section-heading">Game Zone</p>
+        <p class="font-home-section-subheading">Play & Win</p>
+        <div class="home-section-game-zone-items">
+          <img src="./assets/spin4x.jpg" alt="" />
+        </div>
+      </div>
+      <div class="home-section-gifting-nykaa">
+        <p class="font-home-section-heading">Gifting At Urban Glam</p>
+        <p class="font-home-section-subheading">Give The Present of Beauty</p>
+        <div class="home-section-gifting-nykaa-items">
+          <img
+            src="https://images-static.nykaa.com/uploads/a92dac26-400d-4158-af51-a7d247658835.jpg?tr=w-600,cm-pad_resize"
+            alt=""
+          />
+          <img
+            src="https://images-static.nykaa.com/uploads/fc68d953-2b29-42f9-8df6-5ee176ad8d01.jpg?tr=w-600,cm-pad_resize"
+            alt=""
+          />
+        </div>
+      </div>
+      <div class="home-section-discover-more">
+        <p class="font-home-section-heading">Discover More At Urban Glam</p>
+        <p class="font-home-section-subheading">Special Offerings</p>
+        <div class="home-section-discover-more-carousel"></div>
+      </div>
+      <div class="home-section-pop-up">
+        <p class="font-home-section-heading">Pop-Up Stores</p>
+        <p class="font-home-section-subheading">From Urban Glam</p>
+        <div class="home-section-pop-up-items"></div>
+        <div class="home-section-pop-up-carousel"></div>
+      </div>
+      <div class="home-section-beauty-advice">
+        <p class="font-home-section-heading">Beauty Advice</p>
+        <p class="font-home-section-subheading">
+          Discover Latest Tips & Tricks
+        </p>
+        <div class="home-section-beauty-advice-items"></div>
+      </div>
+    </div>
+    <div class="footer-playstore">
+      <div>
+        <i class="fa fa-mobile"></i>
+        EXPERIENCE THE URBAN GLAM MOBILE APP
+      </div>
+
+      <div>
+        <img src="./assets/google-playstore.svg" alt="google play store" />
+        <img src="./assets/applestore.svg" alt="Apple play store" />
+      </div>
+    </div>
+
+    <footer id="footer">
+      <div class="footer-layer-1">
+        <div class="footer-list-div">
+          <header><img src="assets/logoPNG.png" alt="Urban Glam" style="height: 40px; width: auto; object-fit: contain; filter: brightness(0) invert(1);"></header>
+          <ul>
+            <li><a href="pages/contact.html" style="color: inherit; text-decoration: none;">About Us</a></li>
+            <li><a href="pages/contact.html" style="color: inherit; text-decoration: none;">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-list-div">
+          <header>Help</header>
+          <ul>
+            <li><a href="pages/contact.html" style="color: inherit; text-decoration: none;">Contact Us</a></li>
+            <li><a href="mailto:support@urbancosmetics.in" style="color: inherit; text-decoration: none;">support@urbancosmetics.in</a></li>
+            <li><a href="mailto:order@urbancosmetics.in" style="color: inherit; text-decoration: none;">order@urbancosmetics.in</a></li>
+            <li><a href="tel:+919152971286" style="color: inherit; text-decoration: none;">+91 9152971286</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-list-div">
+          <header>Legal</header>
+          <ul>
+            <li><a href="pages/terms.html" style="color: inherit; text-decoration: none;">Terms of Service</a></li>
+            <li><a href="pages/privacy.html" style="color: inherit; text-decoration: none;">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-list-div">
+          <header>Connect</header>
+          <ul>
+            <li><a href="https://www.instagram.com/urbanglam__cosmetic_store?igsh=bXYyMG16YzEydGli" target="_blank" style="color: inherit; text-decoration: none;"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+            <li><a href="https://wa.me/919152971286" target="_blank" style="color: inherit; text-decoration: none;"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+            <li><a href="mailto:urbanglambeautycosmetics@gmail.com" style="color: inherit; text-decoration: none;"><i class="fa-solid fa-envelope"></i> Email</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-layer-3">
+        <div class="footer-credit" style="text-align: center; padding: 20px 0;">
+          <p style="margin: 0; font-size: 0.85em;">Shop No. 06, Shiv Shakti Bldg., Shanti Vidyanagri, Ghodbunder Road, Mira Road (E), Thane - 401107</p>
+          <p style="margin: 10px 0 0 0;">&copy; 2024 Urban Glam Beauty & Cosmetics. All rights reserved. | <a href="https://urbancosmetics.in" style="color: inherit;">urbancosmetics.in</a></p>
+        </div>
+      </div>
+    </footer>
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="home/home.js"></script>
+  <script src="navBar/navbar.js"></script>
+  <script src="Sidebar_cart/sidebar.js"></script>
+  <script src="UserProfile/logoutForIndex.js"></script>
+  <script src="theme_fonts/theme.js"></script>
+  </body>
+</html>
+
+<!--  
+
+
+
+ -->

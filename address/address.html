@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Address - Urban Glam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter&family=Roboto:wght@300&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="../theme_fonts/theme.css" />
+    <link rel="stylesheet" href="./address.css" />
+    <link rel="stylesheet" href="../theme_fonts/fonts.css" />
+    <link rel="stylesheet" href="../Sidebar_cart/sidebar.css" />
+    <link rel="icon" href="../assets/favicon_ug.png" id="favicon" />
+    <script
+      src="https://kit.fontawesome.com/b78a585d56.js"
+      crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div id="header">
+      <div id="logo">
+        <img class="header-logo" src="../assets/logoPNG.png" alt="Urban Glam" />
+      </div>
+      <div id="location">
+        <div class="modules sign-up-module">
+          <img
+            class="module-img"
+            src="https://adn-static1.nykaa.com/media/wysiwyg/Payments/desktop-icons/tick-icon.svg"
+            alt="" />
+          <p>Sign-Up</p>
+          <hr class="header-hr" />
+        </div>
+        <div class="modules address-module">
+          <img
+            class="module-img"
+            src="https://adn-static1.nykaa.com/media/wysiwyg/Payments/desktop-icons/edit-icon.svg"
+            alt="" />
+          <p>Address</p>
+          <hr class="header-hr" />
+        </div>
+        <div class="modules payment-module">
+          <img
+            class="module-img"
+            src="https://adn-static1.nykaa.com/media/wysiwyg/Payments/desktop-icons/step-3-icon.svg"
+            alt="" />
+          <p>Payment</p>
+        </div>
+      </div>
+    </div>
+    <div class="cart-sidebar-view">
+      <div class="sidebar-dim-overlay"></div>
+      <div class="coupon-sidebar"></div>
+      <div class="cart-sidebar">
+        <div class="address-header">
+          <div class="cart-sidebar-back-arrow">
+            <img
+              src="https://adn-static1.nykaa.com/media/wysiwyg/Payments/Clear.svg"
+              alt="" />
+          </div>
+        </div>
+        <div class="address-sidebar-all-items">
+          <form class="Address-Form" action="">
+            <p class="font-address-title">New Address</p>
+            <div class="address-Data">
+              <p class="font-address-title">Address</p>
+              <div class="address-pinwarning ad-pinwarn warnings ah1 hide"
+                >Invalid Pincode
+                <i class="fa-solid fa-triangle-exclamation ai1"></i>
+              </div>
+              <div class="coupon-input">
+                <input
+                  type="number"
+                  id="coupon-input-field"
+                  placeholder="Pincode"
+                  class="add-pincode"
+                  maxlength="6" />
+              </div>
+              <div class="address-flatwarning ad-flatwarn warnings ah2 hide1"
+                >This feild is required
+                <i class="fa-solid fa-triangle-exclamation ai1"></i
+              ></div>
+              <div class="coupon-input">
+                <input
+                  type="text"
+                  id="coupon-input-field"
+                  placeholder="House/ Flat/ Office No."
+                  class="add-flat" />
+              </div>
+              <div class="address-areawarning ad-areawarn hide2 ah3 warnings"
+                >Not a valid input
+                <i class="fa-solid fa-triangle-exclamation ai1"></i
+              ></div>
+              <div class="coupon-input">
+                <input
+                  type="text"
+                  id="coupon-input-field"
+                  placeholder="Road Name/ Area/ Colony"
+                  class="add-area" />
+              </div>
+            </div>
+            <div class="default-address-check">
+              <p class="font-address-description">Use as default address</p>
+              <label class="switch">
+                <input type="checkbox" checked />
+                <span class="slider round"></span>
+              </label>
+            </div>
+            <div class="contact-data">
+              <p class="font-address-title">Contact</p>
+              <p class="font-address-regular">
+                Information provided here will be used to contact you for
+                delivery updates
+              </p>
+              <div class="address-namewarning hide4 ah4 warnings"
+                >Not a valid input
+                <i class="fa-solid fa-triangle-exclamation ai1"></i
+              ></div>
+              <div class="coupon-input">
+                <input
+                  type="text"
+                  id="coupon-input-field"
+                  placeholder="Name"
+                  class="add-name" />
+              </div>
+              <div class="address-phonewarning hide5 ah5 warnings"
+                >Not a valid number
+                <i class="fa-solid fa-triangle-exclamation ai1"></i
+              ></div>
+              <div class="coupon-input">
+                <input
+                  type="number"
+                  id="coupon-input-field"
+                  placeholder="Phone"
+                  maxlength="10"
+                  class="add-phone" />
+              </div>
+              <div class="address-mailwarning hide6 ah6 warnings"></div>
+              <div class="coupon-input">
+                <input
+                  type="email"
+                  id="coupon-input-field"
+                  placeholder="Email ID (Optional)"
+                  class="add-mail" />
+              </div>
+
+              <!-- <input type="submit" class="font-address-regular Shipping-Button"value="Ship to this address" /> -->
+            </div>
+          </form>
+        </div>
+        <div class="cart-sidebar__footer address__footer">
+          <button
+            class="font-cart-sidebar-headingWhite Shipping-Button"
+            onclick="called()">
+            <p>Ship to this address</p>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="content">
+      <div id="address-text-section">
+        <div id="address-text">
+          <p class="font-address-title">Choose Address</p>
+          <p class="font-address-description">
+            Detailed address will help our delivery partner reach your doorstep
+            quickly
+          </p>
+          <div class="Adding-new-add">
+            <div id="addnewaddress">
+              <div class="addingset">
+                <img
+                  src="https://adn-static1.nykaa.com/media/wysiwyg/Payments/desktop-icons/plus-icon.svg"
+                  alt="" />
+                <p class="font-address-sub-title_pink">Add New Address</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="details-section">
+        <div id="details">
+          <img
+            src="https://adn-static1.nykaa.com/media/wysiwyg/Payments/desktop-icons/header-address.svg"
+            alt="" />
+          <div class="collapse">
+            <button class="collapsible col1 font-address-itemsKey">
+              Bag
+              <span class="rightcollapseIcon">
+                <span
+                  id="numberofitems"
+                  class="spanelemright font-address-itemsVal"
+                  >0
+                </span>
+                <img
+                  src="https://adn-static1.nykaa.com/media/wysiwyg/Payments/down.svg"
+                  alt=""
+              /></span>
+            </button>
+            <div class="collapse-content">
+              <div class="cartitem bagitems"></div>
+            </div>
+          </div>
+          <div class="collapse">
+            <button class="collapsible col2 font-address-itemsKey">
+              Price Detail
+              <span class="rightcollapseIcon">
+                <span id="cartvalue" class="spanelemright font-address-itemsVal"
+                  >0</span
+                >
+                <img
+                  src="https://adn-static1.nykaa.com/media/wysiwyg/Payments/down.svg"
+                  alt="" />
+              </span>
+            </button>
+            <div class="collapse-content col1 col2">
+              <div class="cartitem pricesection"></div>
+            </div>
+          </div>
+          <div id="secure">
+            <div>
+              <p class="font-address-regular">
+                Buy authentic products. Pay securely. Easy returns and exchange
+              </p>
+            </div>
+            <div>
+              <img
+                src="https://adn-static1.nykaa.com/media/wysiwyg/Payments/desktop-icons/pay-secure-lock.png"
+                alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="address.js"></script>
+  <script src="../Sidebar_cart/sidebar.js"></script>
+  <script src="../theme_fonts/theme.js"></script>
+</html>

@@ -1,0 +1,77 @@
+{
+  "navigation": [
+    {
+      "id": "makeup",
+      "name": "Makeup",
+      "slug": "makeup",
+      "subcategories": [
+        "Face",
+        "Eyes",
+        "Lips",
+        "Nails",
+        "Makeup Tools",
+        "Makeup Kits"
+      ]
+    },
+    {
+      "id": "skin",
+      "name": "Skin",
+      "slug": "skin",
+      "subcategories": [
+        "Moisturizers",
+        "Cleansers",
+        "Serums",
+        "Face Masks",
+        "Sunscreen",
+        "Face Wash"
+      ]
+    },
+    {
+      "id": "hair",
+      "name": "Hair",
+      "slug": "hair",
+      "subcategories": [
+        "Shampoo",
+        "Conditioner",
+        "Hair Oil",
+        "Hair Serum",
+        "Hair Styling",
+        "Hair Color"
+      ]
+    },
+    {
+      "id": "bath-body",
+      "name": "Bath & Body",
+      "slug": "bath-body",
+      "subcategories": [
+        "Body Wash",
+        "Body Lotion",
+        "Body Scrub",
+        "Hand Cream",
+        "Bathing Accessories"
+      ]
+    },
+    {
+      "id": "fragrance",
+      "name": "Fragrance",
+      "slug": "fragrance",
+      "subcategories": [
+        "Perfumes",
+        "Body Mist",
+        "Deodorants",
+        "Attars"
+      ]
+    },
+    {
+      "id": "wellness",
+      "name": "Wellness",
+      "slug": "wellness",
+      "subcategories": [
+        "Vitamins & Supplements",
+        "Health Drinks",
+        "Sanitizers",
+        "Face Masks & Covers"
+      ]
+    }
+  ]
+}
